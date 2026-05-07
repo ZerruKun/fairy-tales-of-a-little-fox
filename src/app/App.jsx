@@ -1,7 +1,12 @@
 import "./styles/global.css";
+import { WelcomePage } from "../pages/welcome/ui/WelcomePage";
 
 function App() {
-  return <div>123</div>;
+  return (
+    <div>
+      <WelcomePage />
+    </div>
+  );
 }
 
 export default App;
